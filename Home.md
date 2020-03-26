@@ -1,4 +1,5 @@
 Welcome to the Geekbrains_HTML_CSS_course wiki!
+
 [Методичка №1. Быстрый старт](https://d2xzmw6cctk25h.cloudfront.net/asset/662569/attachment/b0a2a7acb553f1ecaa1cb4ca6c9e0cc3.pdf)
 
 [Методичка №2](https://d2xzmw6cctk25h.cloudfront.net/asset/783509/attachment/a81959f558e6c2519745b3202b779eb8.pdf)
