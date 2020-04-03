@@ -5,3 +5,5 @@ Welcome to the Geekbrains_HTML_CSS_course wiki!
 [Методичка №2](https://d2xzmw6cctk25h.cloudfront.net/asset/783509/attachment/a81959f558e6c2519745b3202b779eb8.pdf)
 
 [Методичка_№3](https://d2xzmw6cctk25h.cloudfront.net/asset/662573/attachment/0830a9b745d89cb31b9568cdad68c5bd.pdf)
+
+[Методичка_№4](https://d2xzmw6cctk25h.cloudfront.net/asset/662574/attachment/8a92b6520a7fc822a0e0ba7db18869cd.pdf)
